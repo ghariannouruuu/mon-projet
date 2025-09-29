@@ -1,1 +1,3 @@
+<<<<<<< HEAD
 Modification sur BranchA
+=======
